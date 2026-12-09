@@ -1,0 +1,554 @@
+[rt] SCHED_FIFO 50 on CPU 3
+[pi_node] catalog v0.8, self cockpit, default leader cockpit, heartbeat 20 ms, log 30000 entries, seed 0, debug
+[pps] on GPIO 16 (BCM)
+[cockpit] ERROR reasons=0x03
+[deg] canA ok
+[deg] canB ok
+[zone] steering heard
+[zone] drivetrain heard
+[fault] zone 1 reason 3 (from N2)
+raft: LEADER, term 1, last 0
+raft: leader appends idx 1 term 1 MEMBER NOP
+[raft] term 1 leader cockpit (this node)
+[fault] zone 1 reason 3 (from N3)
+[udp] listening on 8000
+RAFT idx 1 term 1 MEMBER NOP
+[cockpit] ERROR reasons=0x01
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+[cloud] uplink up
+PPS global=277.000012 s local=277.000012 s late=12 us drift=0 ppb corr=0 us (time master)
+[state] ERROR reasons=0x01
+[cockpit] ERROR reasons=0x01
+raft: leader appends idx 2 term 1 MEMBER COCKPIT_ERROR
+RAFT idx 2 term 1 MEMBER COCKPIT_ERROR
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+raft: leader appends idx 3 term 1 MEMBER COCKPIT_OK
+RAFT idx 3 term 1 MEMBER COCKPIT_OK
+PPS global=278.000000 s local=278.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=279.000000 s local=279.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=280.000000 s local=280.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=281.000000 s local=281.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=282.000000 s local=282.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=283.000000 s local=283.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=284.000022 s local=284.000022 s late=22 us drift=0 ppb corr=0 us (time master)
+PPS global=285.000000 s local=285.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=286.000000 s local=286.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=287.000000 s local=287.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=288.000000 s local=288.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=289.000000 s local=289.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=290.000000 s local=290.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=291.000000 s local=291.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=292.000000 s local=292.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=293.000000 s local=293.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=294.000000 s local=294.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=295.000000 s local=295.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=296.000000 s local=296.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=297.000000 s local=297.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=298.000016 s local=298.000016 s late=16 us drift=0 ppb corr=0 us (time master)
+PPS global=299.000000 s local=299.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=300.000028 s local=300.000028 s late=28 us drift=0 ppb corr=0 us (time master)
+PPS global=301.000000 s local=301.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=302.000010 s local=302.000010 s late=10 us drift=0 ppb corr=0 us (time master)
+PPS global=303.000000 s local=303.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=304.000000 s local=304.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=305.000000 s local=305.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=306.000000 s local=306.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=307.000000 s local=307.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=308.000000 s local=308.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=309.000025 s local=309.000025 s late=25 us drift=0 ppb corr=0 us (time master)
+PPS global=310.000000 s local=310.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=311.000000 s local=311.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=312.000000 s local=312.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=313.000000 s local=313.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=314.000016 s local=314.000016 s late=16 us drift=0 ppb corr=0 us (time master)
+PPS global=315.000000 s local=315.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=316.000014 s local=316.000014 s late=14 us drift=0 ppb corr=0 us (time master)
+PPS global=317.000010 s local=317.000010 s late=10 us drift=0 ppb corr=0 us (time master)
+PPS global=318.000000 s local=318.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=319.000020 s local=319.000020 s late=20 us drift=0 ppb corr=0 us (time master)
+PPS global=320.000000 s local=320.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=321.000000 s local=321.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=322.000000 s local=322.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=323.000000 s local=323.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=324.000000 s local=324.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=325.000000 s local=325.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=326.000000 s local=326.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+PPS global=327.000015 s local=327.000015 s late=15 us drift=0 ppb corr=0 us (time master)
+PPS global=328.000000 s local=328.000000 s late=0 us drift=0 ppb corr=0 us (time master)
+[state] ERROR reasons=0x04
+[cockpit] ERROR reasons=0x04
+raft: silent (was leader), term 1
+[raft] term 1 leader none
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N3)
+[raft] term 2 leader none
+[raft] term 2 leader drivetrain
+RAFT idx 4 term 2 MEMBER NOP
+RAFT idx 5 term 2 MEMBER NODE cockpit DOWN
+RAFT idx 6 term 2 MEMBER COCKPIT_ERROR
+RAFT idx 7 term 2 EVENT cockpit 1 (test button)
+PPS global=329.000000 s local=329.000618 s late=0 us drift=-500000 ppb corr=62 us (follower)
+PPS global=330.000051 s local=330.000804 s late=51 us drift=-360380 ppb corr=9 us (follower)
+PPS global=331.000000 s local=331.000721 s late=0 us drift=-66502 ppb corr=-295 us (follower)
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+raft: rejoining, listening 100 ms
+[raft] term 2 leader none
+[raft] term 2 leader drivetrain
+RAFT idx 8 term 2 MEMBER NODE cockpit UP
+RAFT idx 9 term 2 MEMBER COCKPIT_OK
+RAFT idx 10 term 2 MEMBER LINK cockpit A UP
+RAFT idx 11 term 2 MEMBER LINK cockpit B UP
+PPS global=332.000129 s local=332.000803 s late=129 us drift=-134940 ppb corr=-246 us (follower)
+PPS global=333.000000 s local=333.000418 s late=0 us drift=377576 ppb corr=-34 us (follower)
+PPS global=334.000000 s local=333.999830 s late=0 us drift=452139 ppb corr=160 us (follower)
+PPS global=335.000000 s local=334.999170 s late=0 us drift=489875 ppb corr=-13 us (follower)
+PPS global=336.000000 s local=335.999271 s late=0 us drift=356560 ppb corr=28 us (follower)
+PPS global=337.000000 s local=336.999760 s late=0 us drift=-244182 ppb corr=55 us (follower)
+PPS global=338.000000 s local=337.999640 s late=0 us drift=-194754 ppb corr=-186 us (follower)
+RAFT idx 12 term 2 MEMBER LINK steering A DOWN
+PPS global=339.000000 s local=338.999835 s late=0 us drift=-64335 ppb corr=29 us (follower)
+[fault] zone 3 reason 3 (from N2)
+RAFT idx 13 term 2 MEMBER LINK steering A UP
+PPS global=340.000000 s local=339.999870 s late=0 us drift=-31031 ppb corr=24 us (follower)
+PPS global=341.000000 s local=340.999742 s late=0 us drift=6907 ppb corr=-15 us (follower)
+[state] ERROR reasons=0x10
+[fault] zone 2 reason 1 (from N2)
+[cockpit] ERROR reasons=0x10
+RAFT idx 14 term 2 EVENT steering 1 (test button)
+RAFT idx 15 term 2 MEMBER COCKPIT_ERROR
+RAFT idx 16 term 2 MEMBER NODE steering DOWN
+PPS global=342.000000 s local=341.999327 s late=0 us drift=214770 ppb corr=-3 us (follower)
+[zone] N2 LOST
+[cockpit] ERROR reasons=0x12
+[fault] zone 2 reason 3 (from N3)
+[zone] steering LOST
+[cockpit] ERROR reasons=0x02
+PPS global=343.000000 s local=342.999431 s late=0 us drift=136700 ppb corr=-140 us (follower)
+PPS global=344.000000 s local=343.999399 s late=0 us drift=-2035 ppb corr=77 us (follower)
+PPS global=345.000000 s local=344.998852 s late=0 us drift=249607 ppb corr=-15 us (follower)
+[fault] zone 3 reason 3 (from N2)
+PPS global=346.000000 s local=345.998987 s late=0 us drift=169173 ppb corr=-15 us (follower)
+RAFT idx 17 term 2 MEMBER NODE steering UP
+RAFT idx 18 term 2 MEMBER LINK steering A UP
+RAFT idx 19 term 2 MEMBER LINK steering B UP
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+[zone] steering heard
+RAFT idx 20 term 2 MEMBER COCKPIT_OK
+[fault] zone 1 reason 3 (from N2)
+PPS global=347.000000 s local=346.998935 s late=0 us drift=-13445 ppb corr=-2 us (follower)
+PPS global=348.000000 s local=347.998915 s late=0 us drift=53751 ppb corr=8 us (follower)
+PPS global=349.000000 s local=348.999539 s late=0 us drift=-262021 ppb corr=103 us (follower)
+PPS global=350.000000 s local=349.999590 s late=0 us drift=-351258 ppb corr=26 us (follower)
+PPS global=351.000438 s local=350.999557 s late=438 us drift=73378 ppb corr=63 us (follower)
+PPS global=352.000000 s local=351.999330 s late=0 us drift=171334 ppb corr=-56 us (follower)
+PPS global=353.000000 s local=352.999064 s late=0 us drift=64556 ppb corr=52 us (follower)
+PPS global=354.000000 s local=353.998640 s late=0 us drift=276881 ppb corr=-223 us (follower)
+[state] ERROR reasons=0x10
+[fault] zone 3 reason 1 (from N3)
+[cockpit] ERROR reasons=0x10
+[fault] zone 3 reason 3 (from N2)
+[zone] N3 LOST
+[cockpit] ERROR reasons=0x12
+raft: pre-vote for term 3
+raft: candidate, term 3
+[zone] drivetrain LOST
+[raft] term 3 leader none
+raft: LEADER, term 3, last 20
+raft: leader appends idx 21 term 3 MEMBER NOP
+raft: leader appends idx 22 term 3 MEMBER NODE drivetrain DOWN
+raft: leader appends idx 23 term 3 MEMBER COCKPIT_ERROR
+raft: leader appends idx 24 term 3 EVENT drivetrain 1 (test button)
+[raft] term 3 leader cockpit (this node)
+RAFT idx 21 term 3 MEMBER NOP
+RAFT idx 22 term 3 MEMBER NODE drivetrain DOWN
+RAFT idx 23 term 3 MEMBER COCKPIT_ERROR
+RAFT idx 24 term 3 EVENT drivetrain 1 (test button)
+[cockpit] ERROR reasons=0x02
+PPS global=355.000000 s local=354.998470 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=356.000000 s local=355.998198 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=357.000000 s local=356.997927 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=358.000000 s local=357.997655 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=359.000000 s local=358.997383 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=360.000000 s local=359.997111 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=361.000000 s local=360.996840 s late=0 us drift=271744 ppb corr=40 us (time master)
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+[zone] drivetrain heard
+raft: leader appends idx 25 term 3 MEMBER NODE drivetrain UP
+raft: leader appends idx 26 term 3 MEMBER COCKPIT_OK
+RAFT idx 25 term 3 MEMBER NODE drivetrain UP
+RAFT idx 26 term 3 MEMBER COCKPIT_OK
+raft: leader appends idx 27 term 3 MEMBER LINK drivetrain A UP
+raft: leader appends idx 28 term 3 MEMBER LINK drivetrain B UP
+RAFT idx 27 term 3 MEMBER LINK drivetrain A UP
+RAFT idx 28 term 3 MEMBER LINK drivetrain B UP
+PPS global=362.000000 s local=361.996568 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=363.000000 s local=362.996296 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=364.000000 s local=363.996025 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=365.000000 s local=364.995753 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=366.000000 s local=365.995481 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=367.000000 s local=366.995210 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=368.000000 s local=367.994938 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=369.000000 s local=368.994666 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=370.000000 s local=369.994395 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=371.000000 s local=370.994123 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=372.000000 s local=371.993851 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=373.000000 s local=372.993580 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=374.000000 s local=373.993308 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=375.000000 s local=374.993036 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 3 reason 3 (from N2)
+raft: leader appends idx 29 term 3 MEMBER LINK steering B DOWN
+RAFT idx 29 term 3 MEMBER LINK steering B DOWN
+PPS global=376.000000 s local=375.992765 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=377.000000 s local=376.992493 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=378.000000 s local=377.992221 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=379.000000 s local=378.991950 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=380.000000 s local=379.991678 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 3 reason 3 (from N2)
+raft: leader appends idx 30 term 3 MEMBER LINK steering B UP
+RAFT idx 30 term 3 MEMBER LINK steering B UP
+PPS global=381.000000 s local=380.991406 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=382.000000 s local=381.991135 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 3 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N2)
+raft: leader appends idx 31 term 3 MEMBER LINK steering A DOWN
+RAFT idx 31 term 3 MEMBER LINK steering A DOWN
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 3 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N2)
+PPS global=383.000000 s local=382.990863 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 3 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 3 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 3 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N2)
+PPS global=384.000000 s local=383.990591 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=385.000000 s local=384.990320 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=386.000000 s local=385.990048 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=387.000000 s local=386.989776 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=388.000000 s local=387.989505 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=389.000000 s local=388.989233 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=390.000000 s local=389.988961 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=391.000000 s local=390.988690 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=392.000000 s local=391.988418 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=393.000000 s local=392.988146 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=394.000000 s local=393.987875 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=395.000000 s local=394.987603 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=396.000000 s local=395.987331 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 3 reason 3 (from N2)
+raft: leader appends idx 32 term 3 MEMBER LINK steering A UP
+RAFT idx 32 term 3 MEMBER LINK steering A UP
+PPS global=397.000000 s local=396.987060 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 2 reason 3 (from N3)
+raft: leader appends idx 33 term 3 MEMBER LINK drivetrain A DOWN
+RAFT idx 33 term 3 MEMBER LINK drivetrain A DOWN
+PPS global=398.000000 s local=397.986788 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=399.000000 s local=398.986516 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 1 reason 3 (from N3)
+PPS global=400.000000 s local=399.986245 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=401.000000 s local=400.985973 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=402.000000 s local=401.985701 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=403.000000 s local=402.985430 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=404.000000 s local=403.985158 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=405.000000 s local=404.984886 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=406.000000 s local=405.984615 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=407.000000 s local=406.984343 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 1 reason 3 (from N3)
+PPS global=408.000000 s local=407.984071 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=409.000000 s local=408.983800 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 2 reason 3 (from N3)
+PPS global=410.000000 s local=409.983528 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=411.000000 s local=410.983256 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=412.000000 s local=411.982985 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=413.000000 s local=412.982713 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=414.000000 s local=413.982441 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=415.000000 s local=414.982170 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=416.000000 s local=415.981898 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 1 reason 3 (from N3)
+PPS global=417.000000 s local=416.981626 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=418.000000 s local=417.981355 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=419.000000 s local=418.981083 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=420.000000 s local=419.980811 s late=0 us drift=271744 ppb corr=40 us (time master)
+raft: leader appends idx 34 term 3 MEMBER LINK drivetrain A UP
+RAFT idx 34 term 3 MEMBER LINK drivetrain A UP
+PPS global=421.000000 s local=420.980540 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=422.000000 s local=421.980268 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=423.000000 s local=422.979996 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=424.000000 s local=423.979725 s late=0 us drift=271744 ppb corr=40 us (time master)
+[fault] zone 2 reason 3 (from N3)
+PPS global=425.000000 s local=424.979453 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=426.000000 s local=425.979181 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=427.000000 s local=426.978910 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=428.000000 s local=427.978638 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=429.000000 s local=428.978366 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=430.000000 s local=429.978095 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=431.000000 s local=430.977823 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=432.000000 s local=431.977551 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=433.000000 s local=432.977280 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=434.000000 s local=433.977008 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=435.000000 s local=434.976736 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=436.000000 s local=435.976465 s late=0 us drift=271744 ppb corr=40 us (time master)
+[state] ERROR reasons=0x01
+[cockpit] ERROR reasons=0x01
+raft: leader appends idx 35 term 3 MEMBER COCKPIT_ERROR
+RAFT idx 35 term 3 MEMBER COCKPIT_ERROR
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+raft: leader appends idx 36 term 3 MEMBER COCKPIT_OK
+RAFT idx 36 term 3 MEMBER COCKPIT_OK
+PPS global=437.000000 s local=436.976193 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=438.000002 s local=437.975923 s late=2 us drift=271744 ppb corr=40 us (time master)
+PPS global=439.000000 s local=438.975650 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=440.000000 s local=439.975378 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=441.000000 s local=440.975106 s late=0 us drift=271744 ppb corr=40 us (time master)
+[deg] canB DEGRADED
+raft: leader appends idx 37 term 3 MEMBER LINK cockpit B DOWN
+RAFT idx 37 term 3 MEMBER LINK cockpit B DOWN
+PPS global=442.000000 s local=441.974835 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=443.000000 s local=442.974563 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=444.000000 s local=443.974291 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=445.000000 s local=444.974020 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=446.000000 s local=445.973748 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=447.000000 s local=446.973476 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=448.000000 s local=447.973205 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=449.000000 s local=448.972933 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=450.000000 s local=449.972661 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=451.000000 s local=450.972390 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=452.000000 s local=451.972118 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=453.000000 s local=452.971846 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=454.000000 s local=453.971574 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=455.000000 s local=454.971303 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=456.000000 s local=455.971031 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=457.000000 s local=456.970759 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=458.000000 s local=457.970488 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=459.000000 s local=458.970216 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=460.000000 s local=459.969944 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=461.000000 s local=460.969673 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=462.000000 s local=461.969401 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=463.000000 s local=462.969129 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=464.000000 s local=463.968858 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=465.000000 s local=464.968586 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=466.000000 s local=465.968314 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=467.000000 s local=466.968043 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=468.000000 s local=467.967771 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=469.000000 s local=468.967499 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=470.000000 s local=469.967228 s late=0 us drift=271744 ppb corr=40 us (time master)
+[deg] canB ok
+raft: leader appends idx 38 term 3 MEMBER LINK cockpit B UP
+RAFT idx 38 term 3 MEMBER LINK cockpit B UP
+[fault] zone 1 reason 3 (from N3)
+[fault] zone 1 reason 3 (from N2)
+PPS global=471.000000 s local=470.966956 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=472.000000 s local=471.966684 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=473.000000 s local=472.966413 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=474.000000 s local=473.966141 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=475.000000 s local=474.965869 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=476.000000 s local=475.965598 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=477.000000 s local=476.965326 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=478.000000 s local=477.965054 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=479.000000 s local=478.964783 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=480.000000 s local=479.964511 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=481.000000 s local=480.964239 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=482.000000 s local=481.963968 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=483.000000 s local=482.963696 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=484.000000 s local=483.963424 s late=0 us drift=271744 ppb corr=40 us (time master)
+[deg] canA DEGRADED
+raft: leader appends idx 39 term 3 MEMBER LINK cockpit A DOWN
+RAFT idx 39 term 3 MEMBER LINK cockpit A DOWN
+PPS global=485.000000 s local=484.963153 s late=0 us drift=271744 ppb corr=40 us (time master)
+[deg] canB DEGRADED
+raft: leader appends idx 40 term 3 MEMBER LINK cockpit B DOWN
+[zone] N2 LOST
+[zone] N3 LOST
+[state] ERROR reasons=0x02
+[cockpit] ERROR reasons=0x02
+[zone] steering LOST
+[zone] drivetrain LOST
+raft: leader appends idx 41 term 3 MEMBER NODE steering DOWN
+raft: leader appends idx 42 term 3 MEMBER NODE drivetrain DOWN
+raft: leader appends idx 43 term 3 MEMBER COCKPIT_ERROR
+PPS global=486.000000 s local=485.962881 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=487.000000 s local=486.962609 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=488.000000 s local=487.962338 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=489.000000 s local=488.962066 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=490.000000 s local=489.961794 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=491.000000 s local=490.961523 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=492.000000 s local=491.961251 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=493.000000 s local=492.960979 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=494.000000 s local=493.960708 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=495.000000 s local=494.960436 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=496.000000 s local=495.960164 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=497.000000 s local=496.959893 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=498.000000 s local=497.959621 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=499.000000 s local=498.959349 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=500.000000 s local=499.959078 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=501.000000 s local=500.958806 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=502.000000 s local=501.958534 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=503.000000 s local=502.958263 s late=0 us drift=271744 ppb corr=40 us (time master)
+PPS global=504.000000 s local=503.957991 s late=0 us drift=271744 ppb corr=40 us (time master)
+raft: follower, term 4, leader 2
+[raft] term 4 leader steering
+[deg] canA ok
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+[zone] steering heard
+[zone] drivetrain heard
+RAFT idx 40 term 4 MEMBER NOP (replayed)
+RAFT idx 41 term 4 MEMBER NODE cockpit DOWN (replayed)
+RAFT idx 42 term 4 MEMBER COCKPIT_ERROR (replayed)
+RAFT idx 43 term 4 MEMBER NODE cockpit UP (replayed)
+RAFT idx 44 term 4 MEMBER COCKPIT_OK (replayed)
+RAFT idx 45 term 4 MEMBER COCKPIT_ERROR (replayed)
+RAFT idx 46 term 4 MEMBER LINK cockpit A UP (replayed)
+RAFT idx 47 term 4 MEMBER COCKPIT_OK (replayed)
+PPS global=505.000000 s local=504.959694 s late=0 us drift=271744 ppb corr=39 us (follower)
+PPS global=506.000175 s local=505.959102 s late=175 us drift=500000 ppb corr=-84 us (follower)
+PPS global=507.000206 s local=506.958023 s late=206 us drift=500000 ppb corr=0 us (follower)
+PPS global=508.000188 s local=507.956947 s late=188 us drift=500000 ppb corr=5 us (follower)
+PPS global=509.000000 s local=508.956061 s late=0 us drift=500000 ppb corr=21 us (follower)
+[deg] canB ok
+RAFT idx 48 term 4 MEMBER LINK cockpit B UP
+PPS global=510.000085 s local=509.955202 s late=85 us drift=500000 ppb corr=4 us (follower)
+PPS global=511.000000 s local=510.954972 s late=0 us drift=500000 ppb corr=11 us (follower)
+PPS global=512.000043 s local=511.954154 s late=43 us drift=452804 ppb corr=-6 us (follower)
+PPS global=513.000052 s local=512.953303 s late=52 us drift=496435 ppb corr=-9 us (follower)
+PPS global=514.000000 s local=513.952469 s late=0 us drift=499739 ppb corr=18 us (follower)
+PPS global=515.000010 s local=514.952020 s late=10 us drift=499979 ppb corr=15 us (follower)
+PPS global=516.000267 s local=515.951145 s late=267 us drift=498824 ppb corr=52 us (follower)
+PPS global=517.000000 s local=516.950749 s late=0 us drift=499911 ppb corr=5 us (follower)
+PPS global=518.000081 s local=517.949912 s late=81 us drift=499991 ppb corr=-69 us (follower)
+PPS global=519.000501 s local=518.948909 s late=501 us drift=499991 ppb corr=9 us (follower)
+PPS global=520.000000 s local=519.947727 s late=0 us drift=499991 ppb corr=-66 us (follower)
+PPS global=521.000294 s local=520.946580 s late=294 us drift=499991 ppb corr=9 us (follower)
+PPS global=522.000106 s local=521.945430 s late=106 us drift=499991 ppb corr=47 us (follower)
+PPS global=523.000000 s local=522.944635 s late=0 us drift=499991 ppb corr=33 us (follower)
+PPS global=524.000034 s local=523.943758 s late=34 us drift=499991 ppb corr=-15 us (follower)
+PPS global=525.000272 s local=524.942799 s late=272 us drift=499991 ppb corr=38 us (follower)
+PPS global=526.000787 s local=525.941620 s late=787 us drift=499991 ppb corr=13 us (follower)
+PPS global=527.000761 s local=526.939894 s late=761 us drift=499991 ppb corr=9 us (follower)
+PPS global=528.000159 s local=527.938287 s late=159 us drift=499991 ppb corr=5 us (follower)
+PPS global=529.000427 s local=528.937555 s late=427 us drift=499991 ppb corr=33 us (follower)
+PPS global=530.000417 s local=529.936265 s late=417 us drift=499991 ppb corr=31 us (follower)
+PPS global=531.000348 s local=530.934955 s late=348 us drift=499991 ppb corr=-7 us (follower)
+PPS global=532.000274 s local=531.933756 s late=274 us drift=499991 ppb corr=33 us (follower)
+PPS global=533.000515 s local=532.932656 s late=515 us drift=499991 ppb corr=24 us (follower)
+PPS global=534.000592 s local=533.931288 s late=592 us drift=499991 ppb corr=42 us (follower)
+PPS global=536.000000 s local=535.928049 s late=0 us drift=499991 ppb corr=-16 us (follower)
+PPS global=537.000066 s local=536.927287 s late=66 us drift=499991 ppb corr=16 us (follower)
+PPS global=538.000259 s local=537.926384 s late=259 us drift=499991 ppb corr=26 us (follower)
+[state] ERROR reasons=0x04
+[cockpit] ERROR reasons=0x04
+RAFT idx 49 term 4 EVENT cockpit 1 (test button)
+RAFT idx 50 term 4 MEMBER NODE cockpit DOWN
+RAFT idx 51 term 4 MEMBER COCKPIT_ERROR
+[fault] zone 1 reason 3 (from N2)
+[fault] zone 1 reason 3 (from N3)
+PPS global=539.000000 s local=538.925241 s late=0 us drift=499991 ppb corr=20 us (follower)
+PPS global=540.000245 s local=539.924400 s late=245 us drift=499991 ppb corr=13 us (follower)
+PPS global=541.000000 s local=540.923624 s late=0 us drift=499991 ppb corr=-20 us (follower)
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+raft: rejoining, listening 100 ms
+[raft] term 4 leader none
+[raft] term 4 leader steering
+RAFT idx 52 term 4 MEMBER NODE cockpit UP
+RAFT idx 53 term 4 MEMBER COCKPIT_OK
+RAFT idx 54 term 4 MEMBER LINK cockpit A UP
+RAFT idx 55 term 4 MEMBER LINK cockpit B UP
+PPS global=542.000000 s local=541.923464 s late=0 us drift=394092 ppb corr=186 us (follower)
+PPS global=543.000025 s local=542.922718 s late=25 us drift=500000 ppb corr=-10 us (follower)
+PPS global=544.000000 s local=543.922448 s late=0 us drift=474777 ppb corr=-16 us (follower)
+PPS global=545.000000 s local=544.922282 s late=0 us drift=260888 ppb corr=-6 us (follower)
+PPS global=546.000000 s local=545.922100 s late=0 us drift=225686 ppb corr=170 us (follower)
+PPS global=547.000000 s local=546.921707 s late=0 us drift=252743 ppb corr=-8 us (follower)
+PPS global=548.000000 s local=547.921414 s late=0 us drift=350794 ppb corr=10 us (follower)
+PPS global=549.000000 s local=548.921229 s late=0 us drift=251121 ppb corr=2 us (follower)
+PPS global=550.000000 s local=549.920713 s late=0 us drift=371748 ppb corr=7 us (follower)
+[state] ERROR reasons=0x01
+[cockpit] ERROR reasons=0x01
+RAFT idx 56 term 4 MEMBER COCKPIT_ERROR
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+RAFT idx 57 term 4 MEMBER COCKPIT_OK
+PPS global=551.000294 s local=550.919934 s late=294 us drift=489371 ppb corr=13 us (follower)
+PPS global=552.000000 s local=551.919186 s late=0 us drift=499378 ppb corr=25 us (follower)
+PPS global=553.000219 s local=552.918287 s late=219 us drift=499955 ppb corr=23 us (follower)
+[state] ERROR reasons=0x10
+[fault] zone 3 reason 1 (from N3)
+[cockpit] ERROR reasons=0x10
+RAFT idx 58 term 4 EVENT drivetrain 1 (test button)
+RAFT idx 59 term 4 MEMBER COCKPIT_ERROR
+RAFT idx 60 term 4 MEMBER NODE drivetrain DOWN
+[zone] N3 LOST
+[cockpit] ERROR reasons=0x12
+[zone] drivetrain LOST
+[fault] zone 3 reason 3 (from N2)
+[cockpit] ERROR reasons=0x02
+PPS global=554.000000 s local=553.917251 s late=0 us drift=499991 ppb corr=9 us (follower)
+PPS global=555.000531 s local=554.916371 s late=531 us drift=499991 ppb corr=14 us (follower)
+PPS global=556.000000 s local=555.915097 s late=0 us drift=499991 ppb corr=5 us (follower)
+PPS global=557.000039 s local=556.914647 s late=39 us drift=499991 ppb corr=70 us (follower)
+PPS global=558.000539 s local=557.913953 s late=539 us drift=498322 ppb corr=15 us (follower)
+PPS global=559.000000 s local=558.912985 s late=0 us drift=499875 ppb corr=13 us (follower)
+PPS global=560.000000 s local=559.912361 s late=0 us drift=499988 ppb corr=1 us (follower)
+RAFT idx 61 term 4 MEMBER NODE drivetrain UP
+RAFT idx 62 term 4 MEMBER LINK drivetrain A UP
+RAFT idx 63 term 4 MEMBER LINK drivetrain B UP
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+[zone] drivetrain heard
+RAFT idx 64 term 4 MEMBER COCKPIT_OK
+PPS global=561.000082 s local=560.911911 s late=82 us drift=469463 ppb corr=-12 us (follower)
+PPS global=562.000000 s local=561.911501 s late=0 us drift=456985 ppb corr=7 us (follower)
+PPS global=563.000000 s local=562.911291 s late=0 us drift=350189 ppb corr=17 us (follower)
+PPS global=564.000000 s local=563.910840 s late=0 us drift=344058 ppb corr=-15 us (follower)
+PPS global=565.000000 s local=564.910302 s late=0 us drift=442291 ppb corr=0 us (follower)
+[state] ERROR reasons=0x10
+[fault] zone 2 reason 1 (from N2)
+[cockpit] ERROR reasons=0x10
+[zone] N2 LOST
+[cockpit] ERROR reasons=0x12
+[zone] steering LOST
+[fault] zone 2 reason 3 (from N3)
+raft: pre-vote for term 5
+raft: vote for 3 in term 5
+[raft] term 5 leader none
+[raft] term 5 leader drivetrain
+RAFT idx 65 term 5 MEMBER NOP
+RAFT idx 66 term 5 MEMBER NODE steering DOWN
+RAFT idx 67 term 5 MEMBER COCKPIT_ERROR
+RAFT idx 68 term 5 EVENT steering 1 (test button)
+[cockpit] ERROR reasons=0x02
+PPS global=566.000000 s local=565.910117 s late=0 us drift=205925 ppb corr=30 us (follower)
+PPS global=567.000000 s local=566.909631 s late=0 us drift=366581 ppb corr=38 us (follower)
+PPS global=568.000000 s local=567.909343 s late=0 us drift=357326 ppb corr=-13 us (follower)
+PPS global=569.000000 s local=568.909078 s late=0 us drift=335942 ppb corr=-11 us (follower)
+PPS global=570.000000 s local=569.908579 s late=0 us drift=390624 ppb corr=-26 us (follower)
+[zone] steering heard
+RAFT idx 69 term 5 MEMBER NODE steering UP
+RAFT idx 70 term 5 MEMBER LINK steering A UP
+RAFT idx 71 term 5 MEMBER LINK steering B UP
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+RAFT idx 72 term 5 MEMBER COCKPIT_OK
+PPS global=571.000000 s local=570.908507 s late=0 us drift=240388 ppb corr=-72 us (follower)
+PPS global=572.000000 s local=571.909268 s late=0 us drift=-259698 ppb corr=-15 us (follower)
+PPS global=573.000000 s local=572.909468 s late=0 us drift=-428007 ppb corr=158 us (follower)
+PPS global=574.000000 s local=573.909660 s late=0 us drift=-225804 ppb corr=15 us (follower)
+PPS global=575.000000 s local=574.910203 s late=0 us drift=-310223 ppb corr=6 us (follower)
+PPS global=576.000305 s local=575.910193 s late=305 us drift=-199734 ppb corr=0 us (follower)
+[state] ERROR reasons=0x01
+[cockpit] ERROR reasons=0x01
+RAFT idx 73 term 5 MEMBER COCKPIT_ERROR
+[state] NORMAL
+[cockpit] NORMAL reasons=0x00
+RAFT idx 74 term 5 MEMBER COCKPIT_OK
+PPS global=577.000000 s local=576.910084 s late=0 us drift=44718 ppb corr=43 us (follower)
+PPS global=578.000000 s local=577.910633 s late=0 us drift=-250657 ppb corr=-10 us (follower)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
