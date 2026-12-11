@@ -1,0 +1,72 @@
+diff -ru a/car_can_app/src/canbus.c b/car_can_app/src/canbus.c
+--- a/car_can_app/src/canbus.c	2026-11-16 17:05:33.580239900 -0500
++++ b/car_can_app/src/canbus.c	2026-11-16 17:05:56.383282700 -0500
+@@ -427,10 +427,33 @@
+          * so stale CTRL/HB copies are not sent when the wire comes back.
+          * Filters survive stop/start. */
+         can_stop(can_devs[bus]);
+-        can_start(can_devs[bus]);
++        int err = can_start(can_devs[bus]);
++        if (err != 0) {
++            /* With the wire pulled the MCP2515 can fail to reach normal mode; it would then
++             * stay stopped for good. canbus_recover() retries while the bus is degraded. */
++            printk("CAN %c: restart after flush failed (%d), will retry\n", 'A' + bus, err);
++        }
+     }
+ }
+ 
++/* Called while a bus is degraded: if its controller is stopped or bus-off, start it again.
++ * Returns true if a restart was attempted. */
++bool canbus_recover(int bus)
++{
++    enum can_state st;
++    if (can_get_state(can_devs[bus], &st, NULL) != 0) {
++        return false;
++    }
++    if (st != CAN_STATE_STOPPED && st != CAN_STATE_BUS_OFF) {
++        return false;
++    }
++    can_stop(can_devs[bus]);                    /* -EALREADY when already stopped: fine */
++    int err = can_start(can_devs[bus]);
++    printk("CAN %c: controller was %s, restart %s (%d)\n", 'A' + bus,
++           st == CAN_STATE_BUS_OFF ? "bus-off" : "stopped", err == 0 ? "ok" : "failed", err);
++    return true;
++}
++
+ void canbus_get_stats(struct canbus_stats *out)
+ {
+     for (int b = 0; b < NUM_BUSES; b++) {
+diff -ru a/car_can_app/src/canbus.h b/car_can_app/src/canbus.h
+--- a/car_can_app/src/canbus.h	2026-11-16 17:05:33.674448200 -0500
++++ b/car_can_app/src/canbus.h	2026-11-16 17:05:56.384271600 -0500
+@@ -38,6 +38,7 @@
+  * non-heartbeat traffic on that bus until frames arrive again. */
+ void canbus_set_degraded(int bus, bool degraded);
+ bool canbus_is_degraded(int bus);
++bool canbus_recover(int bus);   /* restart a stopped / bus-off controller (call while degraded) */
+ 
+ struct canbus_stats {
+     uint32_t rx[NUM_BUSES];
+diff -ru a/car_can_app/src/monitor.c b/car_can_app/src/monitor.c
+--- a/car_can_app/src/monitor.c	2026-11-16 17:05:33.769694700 -0500
++++ b/car_can_app/src/monitor.c	2026-11-16 17:05:56.392282400 -0500
+@@ -98,6 +98,7 @@
+ {
+     ARG_UNUSED(a); ARG_UNUSED(b); ARG_UNUSED(c);
+     bool zone_alive[2] = { false, false };
++    uint32_t last_recover_ms[NUM_BUSES] = { 0 };
+ 
+     while (1) {
+         k_msleep(HB_MON_PERIOD_MS);
+@@ -119,6 +120,11 @@
+                        deg ? 1 : 0, gpio_pin_get_dt(&led_deg[bus]));
+                 canbus_set_degraded(bus, deg);          /* can_stop()/can_start() when entering */
+                 printk("DEG %c flush done, took %u ms\n", 'A' + bus, k_uptime_get_32() - now);
++            } else if (deg && (int32_t)(now - last_recover_ms[bus]) >= 100) {
++                /* Still degraded: a controller that failed to restart (or went bus-off)
++                 * would never receive again and DEG would never clear. Retry every 100 ms. */
++                last_recover_ms[bus] = now;
++                canbus_recover(bus);
+             }
+         }
+ 
