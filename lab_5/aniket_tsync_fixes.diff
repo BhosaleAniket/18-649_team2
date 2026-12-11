@@ -1,0 +1,66 @@
+--- a/car_can_app/src/raft/tsync.c
++++ b/car_can_app/src/raft/tsync.c
+@@ -123,7 +123,8 @@
+     ref->data[1] = term;
+     ref->data[2] = t->cycle;
+     uint8_t prev = (uint8_t)(t->cycle - 1);
+-    for (int b = 0; b < 2; b++) {
++    for (int k = 0; k < 2; k++) {
++        int b = (k + (t->cycle & 1)) & 1;       /* alternate the stamp bus: A, B, A, ... */
+         if (t->stamp_valid[b] && t->stamp_cycle[b] == prev) {
+             uint64_t s = t->stamp[b];
+             ref->data[3] = (uint8_t)((b + 1) | (((s >> 32) & 0x3F) << 2));
+@@ -155,10 +156,16 @@
+     t->stamp_valid[b] = true;
+ }
+ 
+-static bool find_rx(const tsync_t *t, int b, uint8_t cycle, bool want_relayed, uint64_t *local)
++/* An arrival only pairs if it is recent: the 8-bit cycle wraps every 256 REFs (5.12 s), and an
++ * old entry with the same number must not match after a wrap. */
++#define RX_MAX_AGE_PERIODS 3u
++
++static bool find_rx(const tsync_t *t, int b, uint8_t cycle, bool want_relayed, uint64_t now_local,
++                    uint64_t *local)
+ {
+     for (int i = 0; i < 4; i++) {
+-        if (t->rx[b][i].used && t->rx[b][i].cycle == cycle && t->rx[b][i].relayed == want_relayed) {
++        if (t->rx[b][i].used && t->rx[b][i].cycle == cycle && t->rx[b][i].relayed == want_relayed &&
++            now_local - t->rx[b][i].local <= RX_MAX_AGE_PERIODS * (uint64_t)t->period_us) {
+             *local = t->rx[b][i].local;
+             return true;
+         }
+@@ -217,9 +224,9 @@
+     uint8_t prev = (uint8_t)(cycle - 1);
+     uint64_t f;
+     uint32_t extra = t->rx_latency_us;
+-    if (!find_rx(t, sbus - 1, prev, false, &f)) {
++    if (!find_rx(t, sbus - 1, prev, false, rx_local, &f)) {
+         /* No direct copy on the stamp bus: use a relayed copy if there is one */
+-        if (find_rx(t, 0, prev, true, &f) || find_rx(t, 1, prev, true, &f)) {
++        if (find_rx(t, 0, prev, true, rx_local, &f) || find_rx(t, 1, prev, true, rx_local, &f)) {
+             extra += t->relay_delay_us;
+         } else {
+             return;
+--- a/car_can_app/tests/sim.c
++++ b/car_can_app/tests/sim.c
+@@ -542,6 +542,20 @@
+     run_until(now + 1000000);
+     CHECK(leaders(&who, &term) == 1 && who != l0 && term == (uint8_t)(tt + 1), "leader off: new leader N%u within 1 s, term %u", who, term);
+ 
++
++    /* ---------------- 4b. follower off bus A while the leader is on both ---------------- */
++    printf("4b. Time sync with drivetrain off bus A for 60 s (Pi leads on both buses)\n");
++    reset_world();
++    boot(1, 1, 0); boot(2, 1, 0); boot(3, 1, 0);
++    run_until(15000000);
++    N[3].wire[0] = false;
++    measure_spread = true; spread_max = 0;
++    uint32_t p3 = N[3].ts.steps + N[3].ts.slews;
++    run_until(75000000);
++    uint32_t pairs3 = N[3].ts.steps + N[3].ts.slews - p3;
++    CHECK(pairs3 > 1000, "drivetrain keeps syncing without bus A (%u pairs from 3000 REFs)", pairs3);
++    CHECK(spread_max < 200, "global time spread %.0f us (< 200), no wrap-around jump", spread_max);
++    measure_spread = false;
+     printf("\n%s (%d failure%s)\n", failures ? "FAILED" : "ALL PASSED", failures, failures == 1 ? "" : "s");
+     return failures ? 1 : 0;
+ }
