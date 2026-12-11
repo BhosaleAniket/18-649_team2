@@ -1,0 +1,35 @@
+/*
+ * pcb_clock.overlay - clock for the Team 2 Lab 4 PCB (not the Nucleo)
+ *
+ * The Nucleo takes its 8 MHz HSE from the ST-LINK's MCO output. The custom
+ * PCB has no STM32 crystal (PH0/PH1 are unconnected on U306 and U408), so
+ * that clock never starts and the Nucleo build hangs in clock setup.
+ * Run from the internal 16 MHz HSI instead, with the same 84 MHz SYSCLK
+ * and 48 MHz PLLQ as the Nucleo build:
+ *   16 MHz / M16 = 1 MHz, x N336 = 336 MHz VCO, / P4 = 84 MHz, / Q7 = 48 MHz
+ * HSI is +-1% over temperature (factory trimmed), worse than the ST-LINK
+ * crystal; tsync's drift estimate absorbs it.
+ *
+ * Used when building with -DPCB=1 (see CMakeLists.txt).
+ */
+&clk_hse {
+	status = "disabled";
+};
+
+&clk_hsi {
+	status = "okay";
+};
+
+&pll {
+	div-m = <16>;
+	mul-n = <336>;
+	div-p = <4>;
+	div-q = <7>;
+	clocks = <&clk_hsi>;
+	status = "okay";
+};
+
+&rcc {
+	clocks = <&pll>;
+	clock-frequency = <DT_FREQ_M(84)>;
+};

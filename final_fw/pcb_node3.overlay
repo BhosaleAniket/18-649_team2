@@ -1,0 +1,50 @@
+/*
+ * pcb_node3.overlay - N3 rear / drivetrain on the Team 2 Lab 4 PCB (rev12)
+ * Used with -DPCB=1, on top of boards/nucleo_f401re.overlay and node3.overlay.
+ *
+ * Pins the Nucleo build drives that the PCB wires differently (U408):
+ *   PA0, PA1  Nucleo: CAN_TX_A/B test outputs  PCB: right encoder A/B
+ *             inputs from J402 -> must not be driven (output against the
+ *             encoder). CAN_TX_A/B move to PC10/PC11, the PCB's own
+ *             CAN_TX test points (J404-5, J404-6).
+ *   PB13      Nucleo: RELAY_TX test output   PCB: L298N IN3 -> now IN3.
+ *             RELAY_TX moves to PC12, the PCB's RELAY_TX (J404-20).
+ *   PC2       Nucleo: REF_RX                PCB: PC2_HEARTBEAT (D414)
+ *             -> heartbeat LED, 1 Hz. REF_RX moves to J408.
+ *   PC10, PC11, PD2 (PPS, LEADER, SYNC): PC10/PC11 are CAN_TX test points
+ *             here, PD2 is unconnected -> J408.
+ * H-bridge (the Nucleo build only drove ENA and IN1):
+ *   ENA PA8 TIM1_CH1 and ENB PA9 TIM1_CH2: same 20 kHz duty, both motors
+ *   Forward = IN2 PB12 and IN4 PB14 high, IN1 PC0 and IN3 PB13 low (the
+ *   motors ran backwards the other way round on the bench, 2026-12-09).
+ *   Brake = all four low with EN at 100 % (the L298N fast stop). The brake
+ *   edge to time is now IN2 falling (L298N pin 7); DIR_A (IN1, J404-11)
+ *   stays low on the PCB. If only one motor turns the wrong way, swap its
+ *   two wires at J401/J402.
+ *
+ * Lab 5 signals on spare header J408 (pin 6 = GND):
+ *   J408-1 PC3  PPS      J408-2 PC9  LEADER
+ *   J408-3 PA11 SYNC     J408-4 PB8  REF_RX
+ */
+&tp_can_tx_a { gpios = <&gpioc 10 GPIO_ACTIVE_HIGH>; };
+&tp_can_tx_b { gpios = <&gpioc 11 GPIO_ACTIVE_HIGH>; };
+&tp_relay_tx { gpios = <&gpioc 12 GPIO_ACTIVE_HIGH>; };
+&tp_pps      { gpios = <&gpioc 3  GPIO_ACTIVE_HIGH>; };
+&led_leader  { gpios = <&gpioc 9  GPIO_ACTIVE_HIGH>; };
+&led_sync    { gpios = <&gpioa 11 GPIO_ACTIVE_HIGH>; };
+&tp_ref_rx   { gpios = <&gpiob 8  GPIO_ACTIVE_HIGH>; };
+
+/ {
+    pcb_outputs {
+        compatible = "gpio-leds";
+        led_heartbeat: led_heartbeat { gpios = <&gpioc 2  GPIO_ACTIVE_HIGH>; label = "HEARTBEAT"; };
+        motor_in2:     motor_in2     { gpios = <&gpiob 12 GPIO_ACTIVE_HIGH>; label = "IN2"; };
+        motor_in3:     motor_in3     { gpios = <&gpiob 13 GPIO_ACTIVE_HIGH>; label = "IN3"; };
+        motor_in4:     motor_in4     { gpios = <&gpiob 14 GPIO_ACTIVE_HIGH>; label = "IN4"; };
+    };
+};
+
+/* ENB on TIM1_CH2 (PA9), same timer and period as ENA */
+&motor_pwm {
+    pinctrl-0 = <&tim1_ch1_pa8 &tim1_ch2_pa9>;
+};

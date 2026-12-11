@@ -1,0 +1,27 @@
+/*
+ * pcb_node2.overlay - N2 front / steering on the Team 2 Lab 4 PCB (rev12)
+ * Used with -DPCB=1, on top of boards/nucleo_f401re.overlay and node2.overlay.
+ *
+ * Pins the Nucleo build drives that the PCB wires differently (U306):
+ *   PC2   Nucleo: REF_RX test output   PCB: PC2_SERVO_I, INA181 servo current
+ *         sense through R302 -> must not be driven. REF_RX moves to J307.
+ *   PC10, PC11, PD2 (PPS, LEADER, SYNC): not connected on the PCB -> J307.
+ *   PC3   PCB: PC3_HEARTBEAT (D306, red) -> heartbeat LED, 1 Hz.
+ * Everything else the firmware uses matches the PCB: CAN SPI/CS/INT, DEG A/B,
+ * ERR, CAN RX/TX test points (J303), FL/FR, RELAY_TX, servo PWM, button.
+ *
+ * Lab 5 signals on spare header J307 (pin 6 = GND):
+ *   J307-1 PC4  PPS      J307-2 PC5  LEADER
+ *   J307-3 PB12 SYNC     J307-4 PB13 REF_RX
+ */
+&tp_pps     { gpios = <&gpioc 4  GPIO_ACTIVE_HIGH>; };
+&led_leader { gpios = <&gpioc 5  GPIO_ACTIVE_HIGH>; };
+&led_sync   { gpios = <&gpiob 12 GPIO_ACTIVE_HIGH>; };
+&tp_ref_rx  { gpios = <&gpiob 13 GPIO_ACTIVE_HIGH>; };
+
+/ {
+    pcb_outputs {
+        compatible = "gpio-leds";
+        led_heartbeat: led_heartbeat { gpios = <&gpioc 3 GPIO_ACTIVE_HIGH>; label = "HEARTBEAT"; };
+    };
+};
